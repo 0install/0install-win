@@ -84,7 +84,7 @@
   </data>
   <data name="labelInfo2.Text" xml:space="preserve">
     <value>- Stochează configurația Zero Install și aplicațiile stocate în cache într-un singur director.
-- Nu face automat ca aplicațiile lansate prin Zero Install să fie și portabile.
+- Nu face automat ca aplicațiile lansate prin Zero Install să fie și ele portabile.
 - Versiunile portabile ale Zero Install nu pot realiza integrarea în desktop (de exemplu, crearea de intrări în meniul Start).
 - Luați în considerare utilizarea versiunii obișnuite a Zero Install pe mai multe computere, împreună cu Zero Install Sync.</value>
     <comment>Automatically translated.</comment>

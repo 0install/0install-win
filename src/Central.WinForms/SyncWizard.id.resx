@@ -79,7 +79,7 @@
     <comment>Automatically translated.</comment>
   </data>
   <data name="buttonSetupSubsequent.Text" xml:space="preserve">
-    <value>Tidak, saya sudah mengkonfigurasi komputer-komputer lainnya</value>
+    <value>Tidak, saya sudah mengkonfigurasi komputer lain</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="groupBoxCommandLine.Text" xml:space="preserve">
@@ -155,7 +155,7 @@
     <comment>Automatically translated.</comment>
   </data>
   <data name="labelResetServer.Text" xml:space="preserve">
-    <value>Anda akan mengganti data yang tersimpan di server Sync dengan daftar aplikasi lokal Anda. Setiap perubahan yang telah Anda buat di komputer lain tetapi belum disinkronkan dengan komputer ini akan hilang!</value>
+    <value>Anda akan mengganti data yang tersimpan di server Sync dengan daftar aplikasi lokal Anda. Setiap perubahan yang telah Anda lakukan di komputer lain tetapi belum disinkronkan dengan komputer ini akan hilang!</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="labelResetServerFinished.Text" xml:space="preserve">
@@ -187,7 +187,7 @@
     <comment>Automatically translated.</comment>
   </data>
   <data name="labelSetupWelcome.Text" xml:space="preserve">
-    <value>Zero Install Sync mengambil daftar aplikasi dan integrasi desktop Anda, lalu secara otomatis mentransfernya ke komputer-komputer Anda yang lain.</value>
+    <value>Zero Install Sync mengambil daftar aplikasi dan integrasi desktop Anda, lalu secara otomatis mentransfernya ke komputer Anda yang lain.</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="labelUsername.Text" xml:space="preserve">

@@ -340,7 +340,7 @@ Uložit změny</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="SyncReplaceConfigAsk" xml:space="preserve">
-    <value>Chcete resetovat nastavení synchronizace a začít od začátku?</value>
+    <value>Chcete obnovit nastavení synchronizace a začít od začátku?</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="SyncReplaceConfigNo" xml:space="preserve">
@@ -377,7 +377,7 @@ Data uložená na serveru můžete nahradit tím, že zvolíte možnost, že si 
   </data>
   <data name="UpdateAllCleanWillRemove" xml:space="preserve">
     <value>Tím se automaticky odstraní z mezipaměti implementace, které po aktualizaci již nejsou potřebné. Chcete pokračovat?
-Důležité: Aplikace, které jste dříve „spustili“, aniž byste je přidali do sekce „Moje aplikace“, budou také odstraněny z mezipaměti.  Pokud se rozhodnete je spustit znovu, budete muset být připojeni k internetu.</value>
+Důležité: Aplikace, které jste dříve „spustili“, aniž byste je přidali do složky „Moje aplikace“, budou také odstraněny z mezipaměti.  Pokud se rozhodnete je spustit znovu, budete muset být připojeni k internetu.</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="Working" xml:space="preserve">

@@ -99,7 +99,7 @@
     <comment>Automatically translated.</comment>
   </data>
   <data name="labelInfo.Text" xml:space="preserve">
-    <value>Tyto výsledky vyhledávání poskytuje zrcadlový server. Upozorňujeme, že výchozí zrcadlový server indexuje všechny známé kanály bez ohledu na jejich kvalitu; před spuštěním programů se musíte sami rozhodnout, zda jim důvěřujete.</value>
+    <value>Tyto výsledky vyhledávání poskytuje zrcadlový server. Upozorňujeme, že výchozí zrcadlový server indexuje všechny známé zdroje, bez ohledu na jejich kvalitu; před spuštěním programů se musíte sami rozhodnout, zda jim důvěřujete.</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="textKeywords.HintText" xml:space="preserve">
