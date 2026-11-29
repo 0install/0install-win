@@ -103,7 +103,7 @@
     <comment>Automatically translated.</comment>
   </data>
   <data name="CategoryFileTransfer" xml:space="preserve">
-    <value>Bestandsuitwisseling</value>
+    <value>Bestandsoverdracht</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="CategoryGame" xml:space="preserve">
@@ -367,7 +367,7 @@ U kunt de gegevens op de server vervangen door aan te geven dat u de cryptosleut
     <comment>Automatically translated.</comment>
   </data>
   <data name="UnencryptedSyncServer" xml:space="preserve">
-    <value>Weet u zeker dat u een niet-versleutelde verbinding met een Sync-server wilt gebruiken?
+    <value>Weet u zeker dat u een onversleutelde verbinding met een Sync-server wilt gebruiken?
 Versleutelde verbindingen gebruiken het voorvoegsel https://.</value>
     <comment>Automatically translated.</comment>
   </data>

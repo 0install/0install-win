@@ -127,7 +127,7 @@
     <comment>Automatically translated.</comment>
   </data>
   <data name="labelNewCryptoKeyHint.Text" xml:space="preserve">
-    <value>Tento klíč uchovávejte v tajnosti a jako heslo použijte něco jiného. Tímto způsobem nikdo nezíská přístup k vašim datům, ani kdyby došlo k narušení bezpečnosti serveru.</value>
+    <value>Tento klíč uchovávejte v tajnosti a jako heslo použijte něco jiného. Tímto způsobem nikdo nebude mít přístup k vašim datům, ani kdyby došlo k napadení serveru.</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="labelPassword.Text" xml:space="preserve">
@@ -179,7 +179,7 @@
     <comment>Automatically translated.</comment>
   </data>
   <data name="labelSetup.Text" xml:space="preserve">
-    <value>Je to první počítač, na kterém nastavujete Zero Install Sync?</value>
+    <value>Je to první počítač, který nastavujete pro Zero Install Sync?</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="labelSetupFinished.Text" xml:space="preserve">

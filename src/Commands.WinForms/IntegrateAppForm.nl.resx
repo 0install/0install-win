@@ -139,7 +139,7 @@
     <comment>Manually overriden.</comment>
   </data>
   <data name="checkBoxCapabilities.ToolTip" xml:space="preserve">
-    <value>Informeert het besturingssysteem over de mogelijkheden van de applicatie, zoals de bestandstypen die deze kan verwerken.</value>
+    <value>Geeft aan het besturingssysteem informatie over de mogelijkheden van de applicatie, zoals de bestandstypen die deze kan verwerken.</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="checkBoxContextMenuAll.Text" xml:space="preserve">

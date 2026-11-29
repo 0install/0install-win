@@ -135,7 +135,7 @@
     <comment>Automatically translated.</comment>
   </data>
   <data name="labelAdvancedWarning.Text" xml:space="preserve">
-    <value>Waarschuwing: het wijzigen van deze opties kan ervoor zorgen dat Zero Install niet meer correct werkt.</value>
+    <value>Waarschuwing: als u deze opties wijzigt, kan dit ertoe leiden dat Zero Install niet meer correct werkt.</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="labelLanguage.Text" xml:space="preserve">

@@ -83,7 +83,7 @@
     <comment>Automatically translated.</comment>
   </data>
   <data name="labelInfo2.Text" xml:space="preserve">
-    <value>- 将 Zero Install 的配置和缓存的应用程序存储在同一个目录中。
+    <value>- 将 Zero Install 的配置和缓存的应用程序存储在一个目录中。
 - 通过 Zero Install 启动的应用程序不会自动变为便携版。
 - Zero Install 的便携版无法实现桌面集成（例如创建“开始”菜单项）。
 - 建议在多台计算机上使用常规版 Zero Install 并配合 Zero Install Sync 进行同步。</value>

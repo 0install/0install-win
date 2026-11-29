@@ -127,7 +127,7 @@
     <comment>Automatically translated.</comment>
   </data>
   <data name="labelNewCryptoKeyHint.Text" xml:space="preserve">
-    <value>Houd deze sleutel geheim en gebruik iets anders als wachtwoord. Op deze manier kan niemand toegang krijgen tot uw gegevens, zelfs niet als de server gehackt zou worden.</value>
+    <value>Houd deze sleutel geheim en gebruik iets anders als wachtwoord. Op deze manier kan niemand toegang krijgen tot uw gegevens, zelfs niet als de server zou worden gehackt.</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="labelPassword.Text" xml:space="preserve">
@@ -155,7 +155,7 @@
     <comment>Automatically translated.</comment>
   </data>
   <data name="labelResetServer.Text" xml:space="preserve">
-    <value>U staat op het punt de gegevens die op de Sync-server zijn opgeslagen te vervangen door uw lokale lijst met applicaties. Alle wijzigingen die u op andere computers hebt aangebracht maar die nog niet met deze computer zijn gesynchroniseerd, gaan verloren!</value>
+    <value>U staat op het punt de gegevens die op de Sync-server zijn opgeslagen te vervangen door uw lokale lijst met applicaties. Eventuele wijzigingen die u op andere computers hebt aangebracht maar die nog niet met deze computer zijn gesynchroniseerd, gaan verloren!</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="labelResetServerFinished.Text" xml:space="preserve">
@@ -195,7 +195,7 @@
     <comment>Automatically translated.</comment>
   </data>
   <data name="linkCustomServer.Text" xml:space="preserve">
-    <value>Hoe stel ik mijn eigen synchronisatieserver in?</value>
+    <value>Hoe stel ik mijn eigen Sync-server in?</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="linkRegister.Text" xml:space="preserve">

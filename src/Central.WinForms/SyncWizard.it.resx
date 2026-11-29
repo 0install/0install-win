@@ -119,7 +119,7 @@
     <comment>Automatically translated.</comment>
   </data>
   <data name="labelExistingCryptoKey.Text" xml:space="preserve">
-    <value>Inserisci la chiave crittografica che hai utilizzato in precedenza su questo e/o altri computer:</value>
+    <value>Inserisci la chiave crittografica che hai utilizzato in precedenza su questo e/o su altri computer:</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="labelNewCryptoKey.Text" xml:space="preserve">
@@ -139,7 +139,7 @@
     <comment>Automatically translated.</comment>
   </data>
   <data name="labelRegister2.Text" xml:space="preserve">
-    <value>Dopo aver creato un account, verificato il tuo indirizzo e-mail e preso nota delle tue credenziali di accesso, clicca su "Avanti".</value>
+    <value>Dopo aver creato un account, verificato il tuo indirizzo e-mail e annotato le tue credenziali di accesso, clicca su "Avanti".</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="labelResetClient.Text" xml:space="preserve">
