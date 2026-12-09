@@ -160,7 +160,7 @@ public class AppTileList : UserControl
         _checkBoxIncludeTerminal = new CheckBox
         {
             Dock = DockStyle.Bottom,
-            Height = 20,
+            AutoSize = true,
             Padding = new Padding(left: 4, 0, 0, 0),
             Visible = false,
             TabIndex = 2
