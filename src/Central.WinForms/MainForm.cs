@@ -100,7 +100,7 @@ internal sealed partial class MainForm : Form
         }
 
         if (!ZeroInstallInstance.IsIntegrated && !Locations.IsPortable && !config.KioskMode) ShowDeployNotification();
-        if (ZeroInstallInstance.IsDeployed) SelfUpdateCheck();
+        SelfUpdateCheck();
     }
 
     /// <summary>
