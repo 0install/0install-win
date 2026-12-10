@@ -1,7 +1,6 @@
 <Solution>
   <Folder Name="/Shared/">
     <File Path="Directory.Build.props" />
-    <File Path="nuget.config" />
     <File Path="app.manifest" />
   </Folder>
   <Project Path="Commands.WinForms/Commands.WinForms.csproj" />
