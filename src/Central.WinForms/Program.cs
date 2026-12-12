@@ -25,7 +25,7 @@ public static class Program
 
         try
         {
-            Application.Run(args switch
+            Application.Run(args.Except(["--restart"]).ToArray() switch
             {
                 [] => new MainForm(machineWide: false),
                 ["-m"] or ["--machine"] => new MainForm(machineWide: true),
