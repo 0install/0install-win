@@ -181,7 +181,7 @@ public sealed partial class MainForm : Form
         {
             var startInfo = ProgramUtils.GetStartInfo(["--machine", ..GetCommandLineArgs().Skip(1)]);
             if (!WindowsUtils.IsAdministrator && WindowsUtils.HasUac)
-                startInfo.AsAdmin();
+                startInfo.AsAdmin(gui: true);
             startInfo.Start();
 
             // Close this instance to let the machine-wide one take over
