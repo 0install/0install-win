@@ -41,7 +41,6 @@ namespace ZeroInstall.Commands.WinForms
             this.buttonRefresh = new System.Windows.Forms.Button();
             this.buttonRemove = new System.Windows.Forms.Button();
             this.buttonVerify = new System.Windows.Forms.Button();
-            this.buttonRunAsAdmin = new System.Windows.Forms.Button();
             this.labelLoading = new System.Windows.Forms.Label();
             ((System.ComponentModel.ISupportInitialize)(this.splitContainer)).BeginInit();
             this.splitContainer.Panel2.SuspendLayout();
@@ -142,13 +141,6 @@ namespace ZeroInstall.Commands.WinForms
             this.buttonVerify.UseVisualStyleBackColor = true;
             this.buttonVerify.Click += new System.EventHandler(this.buttonVerify_Click);
             // 
-            // buttonRunAsAdmin
-            // 
-            resources.ApplyResources(this.buttonRunAsAdmin, "buttonRunAsAdmin");
-            this.buttonRunAsAdmin.Name = "buttonRunAsAdmin";
-            this.buttonRunAsAdmin.UseVisualStyleBackColor = true;
-            this.buttonRunAsAdmin.Click += new System.EventHandler(this.buttonRunAsAdmin_Click);
-            // 
             // labelLoading
             // 
             resources.ApplyResources(this.labelLoading, "labelLoading");
@@ -159,7 +151,6 @@ namespace ZeroInstall.Commands.WinForms
             resources.ApplyResources(this, "$this");
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.CancelButton = this.buttonClose;
-            this.Controls.Add(this.buttonRunAsAdmin);
             this.Controls.Add(this.splitContainer);
             this.Controls.Add(this.buttonVerify);
             this.Controls.Add(this.buttonRemove);
@@ -180,7 +171,6 @@ namespace ZeroInstall.Commands.WinForms
         private System.Windows.Forms.Button buttonClose;
         private System.Windows.Forms.Button buttonRefresh;
         private System.Windows.Forms.Button buttonRemove;
-        private System.Windows.Forms.Button buttonRunAsAdmin;
         private System.Windows.Forms.Button buttonVerify;
         private System.Windows.Forms.Label labelCheckedSize;
         private System.Windows.Forms.Label labelCurrentSize;

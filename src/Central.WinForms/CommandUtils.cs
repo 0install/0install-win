@@ -40,7 +40,7 @@ public class CommandUtils
     {
         try
         {
-            return await Task.Run(() => (ExitCode)GetStartInfo(args).Run());
+            return (ExitCode)await GetStartInfo(args).RunAsync();
         }
         #region Error handling
         catch (Exception ex) when (ex is IOException or NotAdminException)

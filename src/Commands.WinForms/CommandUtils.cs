@@ -29,20 +29,25 @@ public static class CommandUtils
     }
 
     /// <summary>
-    /// Starts a 0install-win command elevated as Administrator and does not wait for it to complete.
+    /// Runs a 0install-win command elevated as administrator and waits for it to complete.
     /// </summary>
     /// <param name="args">Command name with arguments to execute.</param>
-    public static void StartAsAdmin(params string?[] args)
+    /// <returns>The command's exit code.</returns>
+    public static async Task<ExitCode> RunAsAdminAsync(params string?[] args)
     {
         try
         {
-            GetStartInfo(args).AsAdmin().Start();
+            return (ExitCode)await GetStartInfo(args).AsAdmin().RunAsync();
         }
         #region Error handling
-        catch (OperationCanceledException) {}
-        catch (Exception ex) when (ex is PlatformNotSupportedException or IOException)
+        catch (OperationCanceledException)
+        {
+            return ExitCode.UserCanceled;
+        }
+        catch (Exception ex) when (ex is PlatformNotSupportedException or IOException or NotAdminException)
         {
             Msg.Inform(null, ex.Message, MsgSeverity.Error);
+            return (ExitCode)(-1);
         }
         #endregion
     }

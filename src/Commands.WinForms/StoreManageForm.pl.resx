@@ -74,10 +74,6 @@
     <value>Usuń</value>
     <comment>Automatically translated.</comment>
   </data>
-  <data name="buttonRunAsAdmin.Text" xml:space="preserve">
-    <value>Uruchom jako administrator</value>
-    <comment>Automatically translated.</comment>
-  </data>
   <data name="buttonVerify.Text" xml:space="preserve">
     <value>Zweryfikuj</value>
     <comment>Automatically translated.</comment>
