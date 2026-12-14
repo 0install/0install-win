@@ -1,6 +1,6 @@
 # Translation review brief
 
-You are reviewing the localized UI strings of Zero Install for Windows (0install-win) for ONE language. 0install-win is a WinForms GUI for Zero Install, a decentralized software installation system. **Do not edit any repository file.** Only read files and write your proposals JSON to the path given in your prompt.
+You are reviewing the localized UI strings of Zero Install for Windows (0install-win) for ONE language. 0install-win packages Zero Install, a decentralized software installation system, for Windows; the strings reviewed here belong to its store service. **Do not edit any repository file.** Only read files and write your proposals JSON to the path given in your prompt.
 
 Your prompt gives you:
 - the language,
@@ -11,10 +11,10 @@ Your prompt gives you:
 - **Context file:** one block per string. Read the whole file in chunks; it is about 130 KB. Each block has:
   - a header `## <resource>: <key>`;
   - `en:`, the English source;
-  - `used:`, the call sites with surrounding code. For form keys, the first usage is the control's declaration in `<Form>.Designer.cs`, which tells you the control type (`Button`, `ToolStripMenuItem`, `Label`, `CheckBox`, `TabPage`, `DataGridViewColumn`, ...);
+  - `used:`, the call sites with surrounding code.;
   - `<lang> [auto|manual|missing]: <translation>`.
 - **Glossary file:** the human ("manual") translations of the 0install-dotnet libraries. Their strings appear side by side with these in the same GUI, so use them as the primary terminology reference. If no glossary file is given, use this language's manual entries in the context file instead.
-- **Repository:** the current working directory. You may open `src/<Project>/<Form>.Designer.cs` to see a control's parent (menu, group box, tab page) and its sibling controls, for access-key collisions and available space.
+- **Repository:** the current working directory. You may open the files referenced by the usages for more context.
 
 ## Status meaning
 - `auto` = DeepL output. Most likely to be wrong; review carefully.
@@ -30,7 +30,6 @@ Your prompt gives you:
   - "integrate" / "desktop integration" is not "desktop shortcut";
   - also watch "run", "interface", "app list", "sync" and "capabilities".
 - **Terminology consistency** with the glossary and with this language's manual entries. If you change a term, fix the same term in this language's other strings too. Labels referring to other UI elements ("click Integrate", "the Options dialog") must match that element's translation.
-- **SyncWizard buttons:** the Next, Back, Cancel and Finish buttons come from the AeroWizard library, not from these files. Your prompt lists their labels for your language if AeroWizard translates them. Labels that refer to them (e.g. "click 'Next'") must match.
 - **Keep literal:**
   - command names (`0install run`, `0install central`, ...) and options (`--batch`);
   - XML names and values (`<implementation>`, `stability`, `testing`);
@@ -80,11 +79,11 @@ Write a JSON array (UTF-8) to the path given in your prompt:
 
 ```json
 [
-  {"project": "Central.WinForms/MainForm", "key": "buttonHelp.Text", "status": "auto",
+  {"project": "Store.Service", "key": "SomeKey", "status": "auto",
    "old": "<current translation copied EXACTLY from the context file>", "new": "<proposed>", "reason": "<short English reason>"}
 ]
 ```
-- `project` is the resource name from the `## <resource>: <key>` header, e.g. `Central.WinForms`, `Store.Service` or `Central.WinForms/MainForm`.
+- `project` is the resource name from the `## <resource>: <key>` header, e.g. `Store.Service`.
 - `old` must equal the current value exactly, character for character, including trailing line breaks (encode line breaks as `\n` in JSON). For `missing` entries, use `""`.
 - Values are plain text, NOT XML-escaped (write `&Help`, not `&amp;Help`).
 - `new` must differ from `old`. It must keep the same placeholders, the same number of line breaks, the same leading/trailing whitespace and the source's access-key count.
