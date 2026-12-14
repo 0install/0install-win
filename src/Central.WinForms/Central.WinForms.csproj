@@ -18,18 +18,18 @@
 
   <!-- Global usings -->
   <ItemGroup>
-    <Using Include="System.Net.Http" />
-    <Using Include="NanoByte.Common.Controls" />
-    <Using Include="NanoByte.Common.Drawing" />
-    <Using Include="ZeroInstall.Central.WinForms.Properties" />
+    <Using Include="Eto.Forms" />
+    <Using Include="NanoByte.Common.EtoControls" />
+    <Using Include="ZeroInstall.Central.EtoForms" />
+    <Using Remove="System.Drawing" />
+    <Using Remove="System.Windows.Forms" />
   </ItemGroup>
 
   <!-- Dependencies -->
   <ItemGroup>
-    <Reference Include="System.Net.Http" />
-    <PackageReference Include="AeroWizard" Version="2.3.1" />
-    <PackageReference Include="NanoByte.Common.WinForms" Version="$(NanoByteCommonVersion)" />
-    <PackageReference Include="ZeroInstall.Commands" Version="$(ZeroInstallVersion)" />
+    <PackageReference Include="ZeroInstall.Central.EtoForms" Version="$(ZeroInstallVersion)" />
+    <PackageReference Include="NanoByte.Common.EtoForms.WinForms" Version="$(NanoByteCommonVersion)" />
+    <PackageReference Include="Eto.Platform.Windows" Version="2.13.0" />
   </ItemGroup>
 
   <!-- Start menu tile -->
@@ -40,33 +40,6 @@
     <Content Include="Logo_*.png">
       <CopyToOutputDirectory>Always</CopyToOutputDirectory>
     </Content>
-  </ItemGroup>
-
-  <!-- WinForms localization resources -->
-  <ItemGroup>
-    <EmbeddedResource Update="IntroDialog.*.resx">
-      <DependentUpon>IntroDialog.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Update="MainForm.*.resx">
-      <DependentUpon>MainForm.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Update="PortableCreatorDialog.*.resx">
-      <DependentUpon>PortableCreatorDialog.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Update="SelectCommandDialog.*.resx">
-      <DependentUpon>SelectCommandDialog.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Update="SyncWizard.*.resx">
-      <DependentUpon>SyncWizard.cs</DependentUpon>
-    </EmbeddedResource>
-  </ItemGroup>
-
-  <!-- .NET Core MSBuild does not support legacy ResGen -->
-  <PropertyGroup Condition="'$(MSBuildRuntimeType)'=='Core'">
-    <GenerateResourceUsePreserializedResources>True</GenerateResourceUsePreserializedResources>
-  </PropertyGroup>
-  <ItemGroup Condition="'$(MSBuildRuntimeType)'=='Core'">
-    <PackageReference Include="System.Resources.Extensions" Version="4.6.0" />
   </ItemGroup>
 
 </Project>

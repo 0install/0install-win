@@ -3,6 +3,7 @@
 
 using NanoByte.Common.Native;
 using ZeroInstall.Commands;
+using ZeroInstall.Commands.EtoForms;
 
 namespace ZeroInstall.Central.WinForms;
 
@@ -14,24 +15,28 @@ public static class Program
     /// <summary>
     /// The main entry point for the application.
     /// </summary>
-    [STAThread] // Required for WinForms
+    [STAThread]
     private static int Main(string[] args)
     {
         ProgramUtils.Init();
         WindowsUtils.SetCurrentProcessAppID(ZeroInstallInstance.IsIntegrated ? "ZeroInstall" : "ZeroInstall.NotIntegrated");
-        Application.EnableVisualStyles();
-        Application.SetCompatibleTextRenderingDefault(false);
-        ErrorReportForm.SetupMonitoring(new("https://0install.de/error-report/"));
+
+        // Central only offers the GUI; 0install-win runs the commands it starts
+        CommandUtils.ExecutableName = "0install-win";
+
+        using var app = new Application(new Eto.WinForms.Platform().ApplyNanoByte());
+        ErrorReportForm.SetupMonitoring(new("https://0install.de/error-report/"), app);
 
         try
         {
-            Application.Run(args.Except(["--restart"]).ToArray() switch
+            var form = args.Except(["--restart"]).ToArray() switch
             {
                 [] => new MainForm(machineWide: false),
                 ["-m"] or ["--machine"] => new MainForm(machineWide: true),
-                [var uri] => new SelectCommandDialog(new(uri)) {ShowInTaskbar = true},
+                [var uri] => (Form)new SelectCommandDialog(new(uri)),
                 _ => throw new FormatException("Unknown command-line arguments.")
-            });
+            };
+            app.Run(form);
         }
         #region Error handling
         catch (Exception ex) when (ex is IOException or UnauthorizedAccessException or InvalidDataException or FormatException)
