@@ -135,7 +135,7 @@
     <comment>Automatically translated.</comment>
   </data>
   <data name="CategoryScience" xml:space="preserve">
-    <value>Ciencia</value>
+    <value>Ciencias</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="CategorySettings" xml:space="preserve">
@@ -311,7 +311,7 @@ en el menú de inicio o en el escritorio.</value>
   </data>
   <data name="SaveChangesNo" xml:space="preserve">
     <value>No
-Descartar cambios</value>
+Deshacer cambios</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="SaveChangesYes" xml:space="preserve">
@@ -381,7 +381,7 @@ Importante: Las aplicaciones que hayas «lanzado» anteriormente sin añadirlas 
     <comment>Manually overriden.</comment>
   </data>
   <data name="Working" xml:space="preserve">
-    <value>En proceso...</value>
+    <value>En funcionamiento...</value>
     <comment>Automatically translated.</comment>
   </data>
 </root>

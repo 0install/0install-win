@@ -155,7 +155,7 @@
     <comment>Automatically translated.</comment>
   </data>
   <data name="labelResetServer.Text" xml:space="preserve">
-    <value>U staat op het punt de gegevens die op de Sync-server zijn opgeslagen te vervangen door uw lokale lijst met applicaties. Eventuele wijzigingen die u op andere computers hebt aangebracht maar die nog niet met deze computer zijn gesynchroniseerd, gaan verloren!</value>
+    <value>U staat op het punt de gegevens die op de Sync-server zijn opgeslagen te vervangen door uw lokale lijst met applicaties. Alle wijzigingen die u op andere computers hebt aangebracht maar die nog niet met deze computer zijn gesynchroniseerd, gaan verloren!</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="labelResetServerFinished.Text" xml:space="preserve">
@@ -215,7 +215,7 @@
     <comment>Automatically translated.</comment>
   </data>
   <data name="pageChangeCryptoKey.Text" xml:space="preserve">
-    <value>Cryptosleutel wijzigen</value>
+    <value>Crypto-sleutel wijzigen</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="pageCredentials.Text" xml:space="preserve">

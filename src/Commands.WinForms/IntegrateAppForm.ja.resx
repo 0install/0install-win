@@ -307,7 +307,7 @@
     <comment>Automatically translated.</comment>
   </data>
   <data name="labelDefaultProgramsSimple.Text" xml:space="preserve">
-    <value>Webブラウザやメールクライアントなどのタスクに使用する既定のプログラム</value>
+    <value>Webブラウザやメールクライアントなどのタスクにデフォルトで設定されるプログラム</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="labelDesktopSimple.Text" xml:space="preserve">
@@ -315,7 +315,7 @@
     <comment>Automatically translated.</comment>
   </data>
   <data name="labelFileTypesSimple.Text" xml:space="preserve">
-    <value>サポートされているファイル形式のデフォルトのハンドラ（これがない場合でも「プログラムから開く」は機能します）</value>
+    <value>サポートされているファイル形式のデフォルトのハンドラー（「このアプリで開く」機能は、これなしでも動作します）</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="labelSendToSimple.Text" xml:space="preserve">

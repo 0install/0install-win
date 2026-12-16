@@ -75,7 +75,7 @@
     <comment>Automatically translated.</comment>
   </data>
   <data name="CategoryAudio" xml:space="preserve">
-    <value>音声</value>
+    <value>オーディオ</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="CategoryAudioVideo" xml:space="preserve">
@@ -211,7 +211,7 @@
     <comment>Automatically translated.</comment>
   </data>
   <data name="IntroCommonAppSummary" xml:space="preserve">
-    <value>一般的な操作を行います</value>
+    <value>一般的な機能はすべて備えています</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="IntroCoolApp" xml:space="preserve">
@@ -227,7 +227,7 @@
     <comment>Automatically translated.</comment>
   </data>
   <data name="IntroOtherAppSummary" xml:space="preserve">
-    <value>他にも何かを行う</value>
+    <value>その他の機能</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="IntroSubtitlesAddApp" xml:space="preserve">
@@ -282,7 +282,7 @@
   </data>
   <data name="PortableDirNotEmptyAsk" xml:space="preserve">
     <value>ディレクトリ「{0} 」にはファイルがあります。
-そこにZero Installのポータブル版を配置してもよろしいですか？</value>
+本当にそこにZero Installのポータブル版を配置してもよろしいですか？</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="PortableMode" xml:space="preserve">
@@ -376,7 +376,7 @@
     <comment>Automatically translated.</comment>
   </data>
   <data name="UpdateAllCleanWillRemove" xml:space="preserve">
-    <value>これにより、更新後に不要となった実装がキャッシュから自動的に削除されます。続行しますか？
+    <value>これにより、更新後に不要になった実装がキャッシュから自動的に削除されます。続行しますか？
 重要：「マイアプリ」に追加せずに以前に「実行」したアプリも、キャッシュから削除されます。それらを再度実行する場合は、インターネットに接続している必要があります。</value>
     <comment>Automatically translated.</comment>
   </data>

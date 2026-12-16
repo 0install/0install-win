@@ -87,7 +87,7 @@
     <comment>Automatically translated.</comment>
   </data>
   <data name="labelChangeCryptoKey.Text" xml:space="preserve">
-    <value>Nie należy uruchamiać programu Zero Install Sync na innych komputerach podczas trwania tego procesu.</value>
+    <value>Nie należy uruchamiać programu Zero Install Sync na innych komputerach, gdy ten proces jest w toku.</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="labelCredentials.Text" xml:space="preserve">
@@ -107,7 +107,7 @@
     <comment>Automatically translated.</comment>
   </data>
   <data name="labelCryptoKeyChangedHint.Text" xml:space="preserve">
-    <value>Wprowadź klucz na innych komputerach, korzystając z okna „Opcje”. Nie używaj tam tego kreatora, ponieważ jest on wymagany wyłącznie do przeprowadzenia początkowej zmiany.</value>
+    <value>Wprowadź klucz na innych komputerach, korzystając z okna „Opcje”. Nie używaj tam tego kreatora, ponieważ jest on wymagany wyłącznie do wykonania początkowej zmiany.</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="labelCryptoKeyNew.Text" xml:space="preserve">
@@ -119,7 +119,7 @@
     <comment>Automatically translated.</comment>
   </data>
   <data name="labelExistingCryptoKey.Text" xml:space="preserve">
-    <value>Wprowadź klucz kryptograficzny, którego używałeś wcześniej na tym i/lub innych komputerach:</value>
+    <value>Wprowadź klucz kryptograficzny używany wcześniej na tym i/lub innych komputerach:</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="labelNewCryptoKey.Text" xml:space="preserve">
@@ -155,7 +155,7 @@
     <comment>Automatically translated.</comment>
   </data>
   <data name="labelResetServer.Text" xml:space="preserve">
-    <value>Za chwilę dane przechowywane na serwerze Sync zostaną zastąpione lokalną listą aplikacji. Wszelkie zmiany wprowadzone na innych komputerach, które nie zostały jeszcze zsynchronizowane z tym komputerem, zostaną utracone!</value>
+    <value>Zamierzasz zastąpić dane przechowywane na serwerze Sync lokalną listą aplikacji. Wszelkie zmiany wprowadzone na innych komputerach, które nie zostały jeszcze zsynchronizowane z tym komputerem, zostaną utracone!</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="labelResetServerFinished.Text" xml:space="preserve">
@@ -167,7 +167,7 @@
     <comment>Automatically translated.</comment>
   </data>
   <data name="labelResetWelcome.Text" xml:space="preserve">
-    <value>Ten kreator pomoże Ci rozwiązać wiele potencjalnych problemów związanych z synchronizacją. Który problem chcesz rozwiązać?</value>
+    <value>Ten kreator pomoże Ci rozwiązać szereg potencjalnych problemów związanych z synchronizacją. Który problem chcesz rozwiązać?</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="labelServer.Text" xml:space="preserve">
@@ -179,7 +179,7 @@
     <comment>Automatically translated.</comment>
   </data>
   <data name="labelSetup.Text" xml:space="preserve">
-    <value>Czy jest to pierwszy komputer, na którym konfigurujesz usługę Zero Install Sync?</value>
+    <value>Czy to pierwszy komputer, na którym konfigurujesz usługę Zero Install Sync?</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="labelSetupFinished.Text" xml:space="preserve">
@@ -203,7 +203,7 @@
     <comment>Automatically translated.</comment>
   </data>
   <data name="optionCustomServer.Text" xml:space="preserve">
-    <value>Użyj serwera niestandardowego:</value>
+    <value>Korzystanie z serwera niestandardowego:</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="optionFileShare.Text" xml:space="preserve">

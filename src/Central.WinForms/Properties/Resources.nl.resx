@@ -107,7 +107,7 @@
     <comment>Automatically translated.</comment>
   </data>
   <data name="CategoryGame" xml:space="preserve">
-    <value>Games</value>
+    <value>Spellen</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="CategoryGraphics" xml:space="preserve">
@@ -195,7 +195,7 @@
     <comment>Automatically translated.</comment>
   </data>
   <data name="IgnoringDuplicateAppListEntry" xml:space="preserve">
-    <value>Duplicaat van de app '{0}' wordt genegeerd.</value>
+    <value>Dubbele app-vermelding voor '{0}' wordt genegeerd.</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="IncludeCommandLineApps" xml:space="preserve">
@@ -367,8 +367,8 @@ U kunt de gegevens op de server vervangen door aan te geven dat u de cryptosleut
     <comment>Automatically translated.</comment>
   </data>
   <data name="UnencryptedSyncServer" xml:space="preserve">
-    <value>Weet u zeker dat u een onversleutelde verbinding met een Sync-server wilt gebruiken?
-Versleutelde verbindingen gebruiken het voorvoegsel https://.</value>
+    <value>Weet u zeker dat u een niet-versleutelde verbinding met een Sync-server wilt gebruiken?
+Versleutelde verbindingen hebben het voorvoegsel https://.</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="Update" xml:space="preserve">

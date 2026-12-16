@@ -175,7 +175,7 @@
     <comment>Automatically translated.</comment>
   </data>
   <data name="DeployNotification" xml:space="preserve">
-    <value>Klikněte zde pro nastavení Zero Install na tomto počítači...</value>
+    <value>Kliknutím nainstalujte Zero Install na tento počítač...</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="EnterFeedUrl" xml:space="preserve">
@@ -232,7 +232,7 @@
   </data>
   <data name="IntroSubtitlesAddApp" xml:space="preserve">
     <value>Pokud se vám aplikace líbí,
-přidejte ji do „Moje aplikace“.</value>
+přidejte ji do složky „Moje aplikace“.</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="IntroSubtitlesCatalogSearch" xml:space="preserve">
@@ -257,7 +257,7 @@ v nabídce Start nebo na ploše.</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="IntroSubtitlesWelcome" xml:space="preserve">
-    <value>S Zero Install nemusíte aplikace instalovat.</value>
+    <value>Díky Zero Install nemusíte aplikace instalovat.</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="MachineWideMode" xml:space="preserve">
@@ -265,7 +265,7 @@ v nabídce Start nebo na ploše.</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="ModifyIntegration" xml:space="preserve">
-    <value>Úprava integrace</value>
+    <value>Upravit integraci</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="MyAppsAdd" xml:space="preserve">
@@ -350,7 +350,7 @@ upravit stávající nastavení</value>
   </data>
   <data name="SyncReplaceConfigYes" xml:space="preserve">
     <value>Ano
-začít od začátku</value>
+začít od nuly</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="SyncServerDataDamaged" xml:space="preserve">
@@ -376,8 +376,8 @@ Data uložená na serveru můžete nahradit tím, že zvolíte možnost, že si 
     <comment>Manually overriden.</comment>
   </data>
   <data name="UpdateAllCleanWillRemove" xml:space="preserve">
-    <value>Tím se automaticky odstraní z mezipaměti implementace, které po aktualizaci již nejsou potřebné. Chcete pokračovat?
-Důležité: Aplikace, které jste dříve „spustili“, aniž byste je přidali do složky „Moje aplikace“, budou také odstraněny z mezipaměti.  Pokud se rozhodnete je spustit znovu, budete muset být připojeni k internetu.</value>
+    <value>Tím se automaticky odstraní z mezipaměti implementace, které po aktualizaci již nejsou potřebné. Pokračovat?
+Důležité: Aplikace, které jste dříve „spustili“, aniž byste je přidali do „Mých aplikací“, budou také odstraněny z mezipaměti.  Pokud se rozhodnete je spustit znovu, budete muset být připojeni k internetu.</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="Working" xml:space="preserve">

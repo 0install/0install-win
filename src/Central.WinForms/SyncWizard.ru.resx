@@ -87,7 +87,7 @@
     <comment>Automatically translated.</comment>
   </data>
   <data name="labelChangeCryptoKey.Text" xml:space="preserve">
-    <value>Не следует запускать Zero Install Sync на других компьютерах, пока идет этот процесс.</value>
+    <value>Не следует запускать Zero Install Sync на других компьютерах, пока этот процесс находится в работе.</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="labelCredentials.Text" xml:space="preserve">
@@ -139,7 +139,7 @@
     <comment>Automatically translated.</comment>
   </data>
   <data name="labelRegister2.Text" xml:space="preserve">
-    <value>После того как вы создали учетную запись, подтвердили свой адрес электронной почты и записали свои учетные данные, нажмите «Далее».</value>
+    <value>После того как вы создали учётную запись, подтвердили свой адрес электронной почты и записали свои учётные данные, нажмите «Далее».</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="labelResetClient.Text" xml:space="preserve">
@@ -151,11 +151,11 @@
     <comment>Automatically translated.</comment>
   </data>
   <data name="labelResetCryptoKey.Text" xml:space="preserve">
-    <value>Все изменения, внесенные вами на других компьютерах, но еще не синхронизированные с этим, будут утеряны!</value>
+    <value>Все изменения, внесенные вами на других компьютерах, но ещё не синхронизированные с этим, будут утеряны!</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="labelResetServer.Text" xml:space="preserve">
-    <value>Вы собираетесь заменить данные, хранящиеся на сервере Sync, своим локальным списком приложений. Все изменения, внесенные вами на других компьютерах, но еще не синхронизированные с этим, будут утеряны!</value>
+    <value>Вы собираетесь заменить данные, хранящиеся на сервере Sync, своим локальным списком приложений. Все изменения, внесенные вами на других компьютерах, но ещё не синхронизированные с этим, будут утеряны!</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="labelResetServerFinished.Text" xml:space="preserve">
@@ -179,7 +179,7 @@
     <comment>Automatically translated.</comment>
   </data>
   <data name="labelSetup.Text" xml:space="preserve">
-    <value>Это первый компьютер, который вы настраиваете для Zero Install Sync?</value>
+    <value>Это первый компьютер, на котором вы настраиваете Zero Install Sync?</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="labelSetupFinished.Text" xml:space="preserve">
@@ -223,7 +223,7 @@
     <comment>Manually overriden.</comment>
   </data>
   <data name="pageCryptoKeyChanged.Text" xml:space="preserve">
-    <value>Криптографический ключ изменен</value>
+    <value>Изменен криптографический ключ</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="pageExistingCryptoKey.Text" xml:space="preserve">

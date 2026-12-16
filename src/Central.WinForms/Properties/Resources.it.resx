@@ -175,7 +175,7 @@
     <comment>Automatically translated.</comment>
   </data>
   <data name="DeployNotification" xml:space="preserve">
-    <value>Fai clic qui per configurare Zero Install su questo computer...</value>
+    <value>Clicca qui per configurare Zero Install su questo computer...</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="EnterFeedUrl" xml:space="preserve">
@@ -195,7 +195,7 @@
     <comment>Manually overriden.</comment>
   </data>
   <data name="IgnoringDuplicateAppListEntry" xml:space="preserve">
-    <value>Ignora la voce duplicata relativa all’app «{0} ».</value>
+    <value>Si ignora la voce duplicata relativa all’app «{0} ».</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="IncludeCommandLineApps" xml:space="preserve">
@@ -227,7 +227,7 @@
     <comment>Automatically translated.</comment>
   </data>
   <data name="IntroOtherAppSummary" xml:space="preserve">
-    <value>svolge altre funzioni</value>
+    <value>fa qualcos'altro</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="IntroSubtitlesAddApp" xml:space="preserve">
@@ -240,12 +240,12 @@ aggiungila a "Le mie app".</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="IntroSubtitlesIntegrateApp" xml:space="preserve">
-    <value>"Integra" un'app per inserirla
+    <value>"Integra" un'applicazione per inserirla
 nel menu Start o sul desktop.</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="IntroSubtitlesMyApps" xml:space="preserve">
-    <value>Da qui puoi gestire il tuo elenco di app preferite.</value>
+    <value>Qui puoi gestire il tuo elenco di app preferite.</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="IntroSubtitlesRunApp" xml:space="preserve">
@@ -281,7 +281,7 @@ nel menu Start o sul desktop.</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="PortableDirNotEmptyAsk" xml:space="preserve">
-    <value>La directory «{0} » non è vuota.
+    <value>La directory "{0}" non è vuota.
 Sei sicuro di voler inserire lì una versione portatile di Zero Install?</value>
     <comment>Automatically translated.</comment>
   </data>
@@ -367,7 +367,7 @@ Puoi sostituire i dati memorizzati sul server selezionando l'opzione che indica 
     <comment>Automatically translated.</comment>
   </data>
   <data name="UnencryptedSyncServer" xml:space="preserve">
-    <value>Sei sicuro di voler utilizzare una connessione non crittografata con un server Sync?
+    <value>Sei sicuro di voler utilizzare una connessione non crittografata a un server Sync?
 Le connessioni crittografate utilizzano il prefisso https://.</value>
     <comment>Automatically translated.</comment>
   </data>

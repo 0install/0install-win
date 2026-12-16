@@ -119,7 +119,7 @@
     <comment>Automatically translated.</comment>
   </data>
   <data name="labelExistingCryptoKey.Text" xml:space="preserve">
-    <value>Veuillez saisir la clé de chiffrement que vous avez utilisée précédemment sur cet ordinateur et/ou sur d'autres :</value>
+    <value>Veuillez saisir la clé de chiffrement que vous avez utilisée précédemment sur cet ordinateur et/ou sur d'autres ordinateurs :</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="labelNewCryptoKey.Text" xml:space="preserve">

@@ -127,7 +127,7 @@
     <comment>Automatically translated.</comment>
   </data>
   <data name="labelNewCryptoKeyHint.Text" xml:space="preserve">
-    <value>이 키는 비밀로 유지하고, 비밀번호로는 다른 것을 사용하십시오. 이렇게 하면 서버가 해킹당하더라도 아무도 귀하의 데이터에 접근할 수 없습니다.</value>
+    <value>이 키는 비밀로 유지하고, 비밀번호에는 다른 것을 사용하십시오. 이렇게 하면 서버가 해킹당하더라도 아무도 귀하의 데이터에 접근할 수 없습니다.</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="labelPassword.Text" xml:space="preserve">
@@ -155,7 +155,7 @@
     <comment>Automatically translated.</comment>
   </data>
   <data name="labelResetServer.Text" xml:space="preserve">
-    <value>Sync 서버에 저장된 데이터를 로컬 애플리케이션 목록으로 대체하려고 합니다. 다른 컴퓨터에서 변경했지만 아직 이 컴퓨터와 동기화되지 않은 모든 변경 사항은 사라집니다!</value>
+    <value>Sync 서버에 저장된 데이터를 로컬 애플리케이션 목록으로 대체하려고 합니다. 다른 컴퓨터에서 변경했지만 아직 이 컴퓨터와 동기화되지 않은 모든 내용은 손실됩니다!</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="labelResetServerFinished.Text" xml:space="preserve">
@@ -195,7 +195,7 @@
     <comment>Automatically translated.</comment>
   </data>
   <data name="linkCustomServer.Text" xml:space="preserve">
-    <value>나만의 동기화 서버를 설정하려면 어떻게 해야 하나요?</value>
+    <value>나만의 Sync 서버를 설정하려면 어떻게 해야 하나요?</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="linkRegister.Text" xml:space="preserve">

@@ -261,7 +261,7 @@ w menu Start lub na pulpicie.</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="MachineWideMode" xml:space="preserve">
-    <value>Tryb obejmujący całe urządzenie</value>
+    <value>Tryb obejmujący całą maszynę</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="ModifyIntegration" xml:space="preserve">
@@ -354,7 +354,7 @@ zacznij od zera</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="SyncServerDataDamaged" xml:space="preserve">
-    <value>Dane przechowywane obecnie na serwerze Sync są uszkodzone.
+    <value>Dane obecnie przechowywane na serwerze Sync są uszkodzone.
 Możesz zastąpić dane przechowywane na serwerze, wybierając opcję, że nie pamiętasz klucza kryptograficznego.</value>
     <comment>Automatically translated.</comment>
   </data>
@@ -368,7 +368,7 @@ Możesz zastąpić dane przechowywane na serwerze, wybierając opcję, że nie p
   </data>
   <data name="UnencryptedSyncServer" xml:space="preserve">
     <value>Czy na pewno chcesz korzystać z niezaszyfrowanego połączenia z serwerem Sync?
-Połączenia szyfrowane wykorzystują prefiks https://.</value>
+Zaszyfrowane połączenia wykorzystują prefiks https://.</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="Update" xml:space="preserve">
@@ -377,7 +377,7 @@ Połączenia szyfrowane wykorzystują prefiks https://.</value>
   </data>
   <data name="UpdateAllCleanWillRemove" xml:space="preserve">
     <value>Spowoduje to automatyczne usunięcie z pamięci podręcznej implementacji, które po aktualizacji nie są już potrzebne. Kontynuować?
-Ważne: Aplikacje, które wcześniej „uruchamiałeś” bez dodawania ich do sekcji „Moje aplikacje”, również zostaną usunięte z pamięci podręcznej. Jeśli zdecydujesz się uruchomić je ponownie, konieczne będzie połączenie z Internetem.</value>
+Ważne: Aplikacje, które wcześniej „uruchamiałeś” bez dodawania ich do sekcji „Moje aplikacje”, również zostaną usunięte z pamięci podręcznej. Jeśli zdecydujesz się je ponownie uruchomić, konieczne będzie połączenie z Internetem.</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="Working" xml:space="preserve">
