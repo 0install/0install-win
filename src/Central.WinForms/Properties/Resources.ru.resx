@@ -199,7 +199,7 @@
     <comment>Automatically translated.</comment>
   </data>
   <data name="IncludeCommandLineApps" xml:space="preserve">
-    <value>Включить приложения с интерфейсом командной строки</value>
+    <value>Включить приложения командной строки</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="Integrate" xml:space="preserve">
@@ -240,7 +240,7 @@
     <comment>Automatically translated.</comment>
   </data>
   <data name="IntroSubtitlesIntegrateApp" xml:space="preserve">
-    <value>«Интегрируйте» приложение, чтобы поместить его
+    <value>«Интегрировать» приложение, чтобы поместить его
 в меню «Пуск» или на рабочий стол.</value>
     <comment>Automatically translated.</comment>
   </data>

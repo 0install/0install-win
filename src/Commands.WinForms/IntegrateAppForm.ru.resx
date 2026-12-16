@@ -307,7 +307,7 @@
     <comment>Automatically translated.</comment>
   </data>
   <data name="labelDefaultProgramsSimple.Text" xml:space="preserve">
-    <value>Программа по умолчанию для выполнения таких задач, как работа в веб-браузере или использование почтового клиента</value>
+    <value>Программа по умолчанию для таких задач, как веб-браузер или почтовый клиент</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="labelDesktopSimple.Text" xml:space="preserve">

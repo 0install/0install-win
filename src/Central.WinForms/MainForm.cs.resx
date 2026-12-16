@@ -63,7 +63,7 @@
     <comment>Manually overriden.</comment>
   </data>
   <data name="buttonAddFeed.Text" xml:space="preserve">
-    <value>Zadejte adresu URL kanálu (jedné aplikace)</value>
+    <value>Zadejte URL kanálu (jedné aplikace)</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="buttonCommandLine.Text" xml:space="preserve">
@@ -75,7 +75,7 @@
     <comment>Automatically translated.</comment>
   </data>
   <data name="buttonFeedEditor.Text" xml:space="preserve">
-    <value>Pomocí nástroje Feed Editor zabalte novou aplikaci</value>
+    <value>Pomocí nástroje Feed Editor vytvořte balíček nové aplikace</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="buttonHelp.Text" xml:space="preserve">

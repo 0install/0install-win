@@ -63,7 +63,7 @@
     <comment>Automatically translated.</comment>
   </data>
   <data name="FailedToCreateTempDir" xml:space="preserve">
-    <value>Impossibile creare una directory temporanea per l'utente '{0}' in '{1}'.</value>
+    <value>Impossibile creare una directory temporanea per l'utente "{0}" in "{1}".</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="FailedToRemoveTempDir" xml:space="preserve">

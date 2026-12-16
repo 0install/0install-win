@@ -163,7 +163,7 @@
     <comment>Automatically translated.</comment>
   </data>
   <data name="CategoryWebBrowser" xml:space="preserve">
-    <value>Browsere web</value>
+    <value>Browserele web</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="CommandLineHint" xml:space="preserve">
@@ -311,7 +311,7 @@ Sunteți sigur că doriți să plasați acolo o versiune portabilă a Zero Insta
   </data>
   <data name="SaveChangesNo" xml:space="preserve">
     <value>Nu
-Ignoră modificările</value>
+Anulează modificările</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="SaveChangesYes" xml:space="preserve">
@@ -345,7 +345,7 @@ Salvează modificările</value>
   </data>
   <data name="SyncReplaceConfigNo" xml:space="preserve">
     <value>Nu
-editați setările existente</value>
+modifică setările existente</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="SyncReplaceConfigYes" xml:space="preserve">

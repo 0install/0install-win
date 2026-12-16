@@ -107,7 +107,7 @@
     <comment>Manually overriden.</comment>
   </data>
   <data name="labelCryptoKeyChangedHint.Text" xml:space="preserve">
-    <value>「オプション」ウィンドウを使用して、他のコンピュータでキーを入力してください。このウィザードは初期設定の変更にのみ必要ですので、他のコンピュータでは使用しないでください。</value>
+    <value>「オプション」ウィンドウを使用して、他のコンピュータでキーを入力してください。このウィザードは初期設定の変更にのみ必要であるため、他のコンピュータでは使用しないでください。</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="labelCryptoKeyNew.Text" xml:space="preserve">
@@ -127,7 +127,7 @@
     <comment>Manually overriden.</comment>
   </data>
   <data name="labelNewCryptoKeyHint.Text" xml:space="preserve">
-    <value>このキーは秘密にしておき、パスワードには別のものを使用してください。そうすれば、万が一サーバーが侵害されたとしても、誰もあなたのデータにアクセスすることはできません。</value>
+    <value>この鍵は秘密にしておき、パスワードには別のものを使用してください。そうすれば、万が一サーバーが侵害されたとしても、誰もあなたのデータにアクセスすることはできません。</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="labelPassword.Text" xml:space="preserve">
@@ -155,7 +155,7 @@
     <comment>Automatically translated.</comment>
   </data>
   <data name="labelResetServer.Text" xml:space="preserve">
-    <value>Syncサーバーに保存されているデータを、ローカルのアプリケーションリストで上書きしようとしています。他のコンピュータで行った変更のうち、まだこのコンピュータと同期されていないものはすべて失われます！</value>
+    <value>Syncサーバーに保存されているデータを、ローカルのアプリケーションリストで上書きしようとしています。他のコンピュータで行った変更のうち、このコンピュータとまだ同期されていないものはすべて失われます！</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="labelResetServerFinished.Text" xml:space="preserve">

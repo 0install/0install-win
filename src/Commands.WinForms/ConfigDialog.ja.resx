@@ -99,7 +99,7 @@
     <comment>Automatically translated.</comment>
   </data>
   <data name="checkBoxAutoApproveKeys.Text" xml:space="preserve">
-    <value>新しいキーを自動的に承認する（キーサーバーに認識されている場合）</value>
+    <value>新しいキーを自動的に承認する（キーサーバーで認識されている場合）</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="checkBoxHelpWithTesting.Text" xml:space="preserve">
