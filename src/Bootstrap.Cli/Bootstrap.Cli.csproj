@@ -13,7 +13,7 @@
 
   <!-- Dependencies -->
   <ItemGroup>
-    <PackageReference Include="ILRepack" Version="2.0.48" />
+    <PackageReference Include="ILRepack" Version="2.0.49" />
     <PackageReference Include="ZeroInstall.Bootstrap" Version="$(ZeroInstallVersion)" GeneratePathProperty="True" />
   </ItemGroup>
 
