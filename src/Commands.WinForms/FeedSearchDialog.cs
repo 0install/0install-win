@@ -43,11 +43,18 @@ public sealed partial class FeedSearchDialog : Form
         try
         {
             await Task.Delay(200, cancellationToken);
-            dataGrid.DataSource = _results = await Task.Run(() => SearchResults.Query(Config.Load(), keywords), cancellationToken);
+            var results = await Task.Run(() => SearchResults.Query(Config.Load(), keywords), cancellationToken);
+            cancellationToken.ThrowIfCancellationRequested(); // Keywords may have changed while the query was running
+
+            dataGrid.DataSource = _results = results;
             errorProvider.SetError(textKeywords, "");
         }
         catch (OperationCanceledException)
         {}
+        catch (Exception ex) when (cancellationToken.IsCancellationRequested)
+        {
+            Log.Debug("Outdated search query failed", ex);
+        }
         catch (Exception ex)
         {
             errorProvider.SetIconAlignment(textKeywords, ErrorIconAlignment.MiddleLeft);
