@@ -27,7 +27,7 @@
 
     <!-- Dependency versions -->
     <NanoByteCommonVersion>3.8.2</NanoByteCommonVersion>
-    <ZeroInstallVersion>2.30.2-rc-pre0055-bf3518c</ZeroInstallVersion>
+    <ZeroInstallVersion>2.30.2-pre-pre0051-49e143b</ZeroInstallVersion>
   </PropertyGroup>
 
   <!-- Global usings -->
