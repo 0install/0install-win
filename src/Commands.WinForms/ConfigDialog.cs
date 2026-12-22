@@ -88,10 +88,21 @@ public sealed partial class ConfigDialog : OKCancelDialog
         }
         #endregion
 
-        SaveImplementationDirs();
-        SaveCatalogSources();
-        SaveTrust();
-        SaveLanguage();
+        try
+        {
+            SaveImplementationDirs();
+            SaveCatalogSources();
+            SaveTrust();
+            SaveLanguage();
+        }
+        #region Error handling
+        catch (Exception ex) when (ex is IOException or UnauthorizedAccessException)
+        {
+            Log.Error("Error saving options", ex);
+            Msg.Inform(this, ex.Message, MsgSeverity.Error);
+            DialogResult = DialogResult.None; // Prevent "OK" button from closing dialog
+        }
+        #endregion
     }
     #endregion
 
