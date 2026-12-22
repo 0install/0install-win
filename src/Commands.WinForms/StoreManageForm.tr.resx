@@ -74,10 +74,6 @@
     <value>&amp;Sil</value>
     <comment>Manually overriden.</comment>
   </data>
-  <data name="buttonRunAsAdmin.Text" xml:space="preserve">
-    <value>Yönetici olarak çalıştır</value>
-    <comment>Manually overriden.</comment>
-  </data>
   <data name="buttonVerify.Text" xml:space="preserve">
     <value>&amp;Doğrula</value>
     <comment>Manually overriden.</comment>

@@ -74,10 +74,6 @@
     <value>Αφαίρεση</value>
     <comment>Manually overriden.</comment>
   </data>
-  <data name="buttonRunAsAdmin.Text" xml:space="preserve">
-    <value>Εκτέλεση ως διαχειριστής</value>
-    <comment>Manually overriden.</comment>
-  </data>
   <data name="buttonVerify.Text" xml:space="preserve">
     <value>Επαλήθευση</value>
     <comment>Manually overriden.</comment>

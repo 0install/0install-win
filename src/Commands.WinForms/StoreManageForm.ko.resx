@@ -74,10 +74,6 @@
     <value>제거</value>
     <comment>Automatically translated.</comment>
   </data>
-  <data name="buttonRunAsAdmin.Text" xml:space="preserve">
-    <value>관리자 권한으로 실행</value>
-    <comment>Automatically translated.</comment>
-  </data>
   <data name="buttonVerify.Text" xml:space="preserve">
     <value>확인</value>
     <comment>Automatically translated.</comment>

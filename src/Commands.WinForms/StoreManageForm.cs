@@ -33,12 +33,6 @@ public sealed partial class StoreManageForm : Form
         this.PreventPinningIfNotIntegrated();
 
         if (Locations.IsPortable) Text += @" - " + Resources.PortableMode;
-        if (WindowsUtils.IsAdministrator) Text += @" (Administrator)";
-        else if (WindowsUtils.HasUac)
-        {
-            buttonRunAsAdmin.AddShieldIcon();
-            buttonRunAsAdmin.Show();
-        }
 
         Shown += delegate { RefreshList(nodes); };
 
@@ -86,6 +80,9 @@ public sealed partial class StoreManageForm : Form
 
     private void OnCheckedEntriesChanged(object? sender, EventArgs e)
     {
+        buttonVerify.RemoveShieldIcon();
+        buttonRemove.RemoveShieldIcon();
+
         if (_treeView.CheckedEntries.Count == 0)
         {
             buttonVerify.Enabled = buttonRemove.Enabled = false;
@@ -94,6 +91,11 @@ public sealed partial class StoreManageForm : Form
         else
         {
             buttonVerify.Enabled = buttonRemove.Enabled = true;
+            if (_treeView.CheckedEntries.Any(x => IsInReadOnlyStore(x.InnerNode)))
+            {
+                buttonVerify.AddShieldIcon();
+                buttonRemove.AddShieldIcon();
+            }
             textCheckedSize.Text = _treeView.CheckedEntries
                                             .Select(x => x.InnerNode)
                                             .Sum(x => x.Size)
@@ -101,34 +103,74 @@ public sealed partial class StoreManageForm : Form
         }
     }
 
-    private void buttonRunAsAdmin_Click(object? sender, EventArgs e)
+    /// <summary>
+    /// Determines whether a node is an implementation located in a read-only implementation store, so removing or verifying it requires elevation.
+    /// </summary>
+    private bool IsInReadOnlyStore(CacheNode node)
     {
-        CommandUtils.StartAsAdmin(StoreMan.Name, "manage");
-        Close();
+        if (node is not ImplementationNode) return false;
+
+        var stores = Services.ImplementationStore is CompositeImplementationStore composite ? composite.Stores : [Services.ImplementationStore];
+        return Path.GetDirectoryName(Path.GetFullPath(node.Path)) is {} storePath
+            && stores.Any(x => x.Kind == ImplementationStoreKind.ReadOnly && x.Path != null && Paths.AreEqual(Path.GetFullPath(x.Path), storePath));
     }
 
-    private void buttonRemove_Click(object? sender, EventArgs e)
+    private async void buttonRemove_Click(object? sender, EventArgs e)
     {
-        if (Msg.YesNo(this, string.Format(Resources.DeleteCheckedEntries, _treeView.CheckedEntries.Count), MsgSeverity.Warn))
-        {
-            try
-            {
-                foreach (var node in _treeView.CheckedEntries.ToList())
-                    node.Remove();
-            }
-            catch (OperationCanceledException) {}
-            finally { RefreshList(); }
-        }
+        if (!Msg.YesNo(this, string.Format(Resources.DeleteCheckedEntries, _treeView.CheckedEntries.Count), MsgSeverity.Warn)) return;
+
+        await ProcessCheckedEntriesAsync(StoreMan.Remove.Name, x => x.Remove());
+        RefreshList();
     }
 
-    private void buttonVerify_Click(object? sender, EventArgs e)
+    private async void buttonVerify_Click(object? sender, EventArgs e)
     {
+        if (await ProcessCheckedEntriesAsync(StoreMan.Verify.Name, x => x.Verify()))
+            RefreshList(); // Elevated process may have removed damaged implementations
+    }
+
+    /// <summary>
+    /// Applies an action to all checked entries. Hands implementations in read-only stores to an elevated <c>store</c> sub-command instead, if possible.
+    /// </summary>
+    /// <param name="subCommand">The name of the <see cref="StoreMan"/> sub-command to run elevated. Must accept one or more digests.</param>
+    /// <param name="action">The action to apply directly.</param>
+    /// <returns><c>true</c> if an elevated process ran; <c>false</c> otherwise.</returns>
+    private async Task<bool> ProcessCheckedEntriesAsync(string subCommand, Action<CacheNodeWithContextMenu> action)
+    {
+        var nodes = _treeView.CheckedEntries.ToList();
+        var elevatedNodes = (!WindowsUtils.IsAdministrator && WindowsUtils.HasUac)
+            ? nodes.Where(x => IsInReadOnlyStore(x.InnerNode)).ToList()
+            : [];
+
+        // Run actions that don't require elevation first
         try
         {
-            foreach (var entry in _treeView.CheckedEntries.ToList())
-                entry.Verify();
+            foreach (var node in nodes.Except(elevatedNodes))
+                action(node);
         }
-        catch (OperationCanceledException) {}
+        catch (OperationCanceledException)
+        {
+            return false;
+        }
+
+        if (elevatedNodes.Count == 0) return false;
+
+        // Disable buttons while elevated actions are running in child process
+        buttonVerify.Enabled = buttonRemove.Enabled = buttonRefresh.Enabled = false;
+
+        try
+        {
+            var exitCode = await CommandUtils.RunAsAdminAsync([
+                StoreMan.Name, subCommand,
+                ..elevatedNodes.Select(x => ((ImplementationNode)x.InnerNode).Digest)
+            ]);
+            return exitCode != ExitCode.UserCanceled;
+        }
+        finally
+        {
+        	// Reactivate buttons after the elevated process closes
+            buttonVerify.Enabled = buttonRemove.Enabled = buttonRefresh.Enabled = true;
+        }
     }
 
     private void buttonRefresh_Click(object sender, EventArgs e)

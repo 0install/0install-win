@@ -74,10 +74,6 @@
     <value>删除</value>
     <comment>Automatically translated.</comment>
   </data>
-  <data name="buttonRunAsAdmin.Text" xml:space="preserve">
-    <value>以管理员身份运行</value>
-    <comment>Automatically translated.</comment>
-  </data>
   <data name="buttonVerify.Text" xml:space="preserve">
     <value>验证</value>
     <comment>Automatically translated.</comment>
