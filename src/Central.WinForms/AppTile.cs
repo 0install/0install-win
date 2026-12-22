@@ -79,6 +79,7 @@ public sealed partial class AppTile : UserControl
         InterfaceUri = interfaceUri ?? throw new ArgumentNullException(nameof(interfaceUri));
         labelName.Text = appName ?? throw new ArgumentNullException(nameof(appName));
         labelSummary.Text = "";
+        pictureBoxIcon.ErrorImage = ImageResources.AppIcon; // Shown if loading an icon from a file fails
         _status = status;
 
         HandleCreated += delegate { RefreshStatus(); };

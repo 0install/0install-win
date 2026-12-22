@@ -132,6 +132,7 @@ public class AppTileManagement
                 tile.SetFeed(feed);
                 SetIcon(tile, feed);
             }
+            else tile.SetIcon(ImageResources.AppIcon);
         }
     }
 
@@ -239,10 +240,12 @@ public class AppTileManagement
         catch (Exception ex) when (ex is WebException or InvalidDataException)
         {
             Log.Info(ex.Message, ex);
+            tile.SetIcon(ImageResources.AppIcon);
         }
         catch (Exception ex) when (ex is IOException or UnauthorizedAccessException)
         {
             Log.Warn(ex.Message, ex);
+            tile.SetIcon(ImageResources.AppIcon);
         }
         #endregion
         finally
