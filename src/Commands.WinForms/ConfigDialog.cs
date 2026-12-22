@@ -266,6 +266,7 @@ public sealed partial class ConfigDialog : OKCancelDialog
             var uri = new FeedUri(input);
             if (listBoxCatalogSources.Items.Contains(uri)) return;
 
+            var previouslyTrusted = TrustDB.LoadSafe().ToNodes();
             using (var handler = new DialogTaskHandler(this))
             {
                 var services = new ServiceProvider(handler);
@@ -273,8 +274,7 @@ public sealed partial class ConfigDialog : OKCancelDialog
             }
             listBoxCatalogSources.Items.Add(uri);
 
-            // Trusted keys may have changed as a side-effect
-            LoadTrust();
+            AddNewlyTrusted(previouslyTrusted);
         }
         #region Error handling
         catch (OperationCanceledException)
@@ -299,6 +299,20 @@ public sealed partial class ConfigDialog : OKCancelDialog
     #region Trust
     private void LoadTrust()
         => treeViewTrustedKeys.Nodes = TrustDB.LoadSafe().ToNodes();
+
+    /// <summary>
+    /// Shows keys that were added to the <see cref="TrustDB"/> on disk as a side-effect of another operation, while preserving any unsaved removals.
+    /// </summary>
+    /// <param name="previouslyTrusted">The keys that were in the <see cref="TrustDB"/> on disk before the operation.</param>
+    private void AddNewlyTrusted(NamedCollection<TrustNode> previouslyTrusted)
+    {
+        var nodes = treeViewTrustedKeys.Nodes!;
+        foreach (var node in TrustDB.LoadSafe().ToNodes())
+        {
+            if (!previouslyTrusted.Contains(node.Name) && !nodes.Contains(node.Name))
+                nodes.Add(node);
+        }
+    }
 
     private void SaveTrust()
         => treeViewTrustedKeys.Nodes!.ToTrustDB().Save();
