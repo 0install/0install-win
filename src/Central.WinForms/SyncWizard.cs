@@ -99,7 +99,7 @@ public sealed partial class SyncWizard : Form
 
     private HttpClient BuildHttpClient() => new()
     {
-        BaseAddress = _config.SyncServer,
+        BaseAddress = _config.SyncServer?.EnsureTrailingSlash(),
         DefaultRequestHeaders =
         {
             Authorization = new NetworkCredential(_config.SyncServerUsername, _config.SyncServerPassword).ToBasicAuth(),
