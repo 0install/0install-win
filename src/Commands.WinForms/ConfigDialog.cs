@@ -73,6 +73,21 @@ public sealed partial class ConfigDialog : OKCancelDialog
 
     private void buttonOK_Click(object sender, EventArgs e)
     {
+        try
+        {
+            _config.SyncServer = ParseSyncServer();
+        }
+        #region Error handling
+        catch (UriFormatException ex)
+        {
+            tabOptions.SelectTab(tabPageSync);
+            textBoxSyncServer.Focus();
+            Msg.Inform(this, ex.Message, MsgSeverity.Warn);
+            DialogResult = DialogResult.None; // Prevent "OK" button from closing dialog
+            return;
+        }
+        #endregion
+
         SaveImplementationDirs();
         SaveCatalogSources();
         SaveTrust();
@@ -320,11 +335,27 @@ public sealed partial class ConfigDialog : OKCancelDialog
 
     private void textBoxSyncServer_TextChanged(object sender, EventArgs e)
     {
-        _config.SyncServer = textBoxSyncServer.IsValid && textBoxSyncServer.Uri != null
-            ? new(textBoxSyncServer.Uri)
-            : new(Config.DefaultSyncServer);
+        try
+        {
+            _config.SyncServer = ParseSyncServer();
+        }
+        #region Error handling
+        catch (UriFormatException)
+        {
+            textBoxSyncServer.ForeColor = Color.Red;
+            return;
+        }
+        #endregion
+
         propertyGridAdvanced.Refresh();
     }
+
+    /// <summary>
+    /// Parses the sync server entered by the user, using the default server if the text box is empty.
+    /// </summary>
+    /// <exception cref="UriFormatException">The user entered something other than an HTTP(S) URL or an absolute local path.</exception>
+    private FeedUri ParseSyncServer()
+        => new(string.IsNullOrEmpty(textBoxSyncServer.Text) ? Config.DefaultSyncServer : textBoxSyncServer.Text);
 
     private void textBoxSyncUsername_TextChanged(object sender, EventArgs e)
     {
