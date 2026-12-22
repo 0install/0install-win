@@ -26,8 +26,8 @@
     <Version>1.0.0-pre</Version>
 
     <!-- Dependency versions -->
-    <NanoByteCommonVersion>3.8.5</NanoByteCommonVersion>
-    <ZeroInstallVersion>2.30.2</ZeroInstallVersion>
+    <NanoByteCommonVersion>3.8.4</NanoByteCommonVersion>
+    <ZeroInstallVersion>2.30.2-pre-pre0124-b6c52a3</ZeroInstallVersion>
   </PropertyGroup>
 
   <!-- Global usings -->
