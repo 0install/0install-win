@@ -261,7 +261,7 @@ public sealed partial class SyncWizard : Form
         using var httpClient = BuildHttpClient();
         try
         {
-            using var response = httpClient.Send(new(HttpMethod.Head, "app-list"));
+            using var response = httpClient.Send(new(HttpMethod.Head, SyncIntegrationManager.GetAppListFileName(_machineWide)));
             if (response.StatusCode == HttpStatusCode.Unauthorized) throw new WebException(Resources.SyncCredentialsInvalid);
             response.EnsureSuccessStatusCode();
         }
@@ -329,12 +329,12 @@ public sealed partial class SyncWizard : Form
     private Stream GetAppListStream()
     {
         if (_config.SyncServer is {IsFile: true, LocalPath: var path})
-            return File.OpenRead(Path.Combine(path, "app-list"));
+            return File.OpenRead(Path.Combine(path, SyncIntegrationManager.GetAppListFileName(_machineWide)));
 
         using var httpClient = BuildHttpClient();
         try
         {
-            using var response = httpClient.Send(new(HttpMethod.Get, "app-list"));
+            using var response = httpClient.Send(new(HttpMethod.Get, SyncIntegrationManager.GetAppListFileName(_machineWide)));
             if (response.StatusCode == HttpStatusCode.Unauthorized) throw new WebException(Resources.SyncCredentialsInvalid);
             response.EnsureSuccessStatusCode();
 
