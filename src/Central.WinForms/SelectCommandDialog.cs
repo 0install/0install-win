@@ -94,7 +94,7 @@ public sealed partial class SelectCommandDialog : OKCancelDialog
     private void UpdateLabels(object sender, EventArgs e)
     {
         labelSummary.Text = (comboBoxCommand.SelectedItem as EntryPointWrapper)?.GetSummary();
-        textBoxCommandLine.Text = GetArgs().Except("--no-wait").Prepend("0install").JoinEscapeArguments();
+        textBoxCommandLine.Text = GetArgs().Prepend("run").Prepend("0install").JoinEscapeArguments();
     }
 
     private void checkBoxPin_CheckedChanged(object sender, EventArgs e)
@@ -111,7 +111,7 @@ public sealed partial class SelectCommandDialog : OKCancelDialog
 
     private void buttonOK_Click(object sender, EventArgs e)
     {
-        CommandUtils.Start(GetArgs().ToArray());
+        CommandUtils.Start(["run", "--no-wait", ..GetArgs()]);
         Close();
     }
 
@@ -120,11 +120,11 @@ public sealed partial class SelectCommandDialog : OKCancelDialog
         Close();
     }
 
+    /// <summary>
+    /// Returns the arguments to pass to <c>0install run</c>.
+    /// </summary>
     private IEnumerable<string> GetArgs()
     {
-        yield return "run";
-        yield return "--no-wait";
-
         string version = comboBoxVersion.SelectedItem?.ToString() ?? comboBoxVersion.Text;
         if (!string.IsNullOrEmpty(version))
         {
