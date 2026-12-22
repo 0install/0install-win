@@ -9,7 +9,7 @@ try {
     if ($LASTEXITCODE -ne 0) {throw "Exit Code: $LASTEXITCODE"}
     if (!$sha) {throw "No successful build found for 0install-dotnet branch $Branch"}
 
-    # Find package by commit rather than highest version, to ignore other branches and force-pushed commits
+    dotnet nuget locals http-cache --clear
     $packages = dotnet package search ZeroInstall.Commands --exact-match --prerelease --source https://nuget.pkg.github.com/0install/index.json --format json
     if ($LASTEXITCODE -ne 0) {throw "Exit Code: $LASTEXITCODE`n$packages"}
     $version = ($packages | Out-String | ConvertFrom-Json).searchResult.packages.version |
