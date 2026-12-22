@@ -5,6 +5,7 @@ pushd $PSScriptRoot
 
 $tempDir = Join-Path ([IO.Path]::GetTempPath()) ([Guid]::NewGuid())
 try {
+    dotnet nuget locals http-cache --clear
     dotnet package download "ZeroInstall.Model@$Version" --prerelease --output $tempDir --verbosity quiet
     if ($LASTEXITCODE -ne 0) {throw "Exit Code: $LASTEXITCODE"}
 

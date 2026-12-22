@@ -1,8 +1,35 @@
 name: Build
-on: [push, pull_request]
+on:
+  push:
+  pull_request:
+  schedule: # Nightly
+    - cron: '17 2 * * *'
+
+env:
+  NIGHTLY_DOTNET_BRANCH: master
 
 jobs:
+  # Nightly
+  build-precondition:
+    if: github.event_name == 'schedule'
+    runs-on: ubuntu-latest
+    outputs:
+      unchanged: ${{steps.build-precondition.outputs.unchanged}}
+    steps:
+      - name: Check for changes since last successful nightly build
+        id: build-precondition
+        env:
+          GH_TOKEN: ${{github.token}}
+        run: |
+          last_nightly=$(gh api -X GET repos/$GITHUB_REPOSITORY/actions/workflows/build.yml/runs -f event=schedule -f status=success -f head_sha=$GITHUB_SHA -f per_page=1 --jq '.workflow_runs[0].created_at // empty')
+          last_dotnet=$(gh api -X GET repos/0install/0install-dotnet/actions/workflows/build.yml/runs -f branch=$NIGHTLY_DOTNET_BRANCH -f event=push -f status=success -f per_page=1 --jq '.workflow_runs[0].updated_at // empty')
+          if [[ -n "$last_dotnet" && "$last_dotnet" < "$last_nightly" ]]; then
+            echo "unchanged=true" >> "$GITHUB_OUTPUT"
+          fi
+
   build:
+    needs: build-precondition
+    if: ${{!failure() && !cancelled() && needs.build-precondition.outputs.unchanged != 'true'}}
     runs-on: windows-latest
     steps:
       # Prepare
@@ -20,6 +47,13 @@ jobs:
         id: gitversion
       - name: Add NuGet package source
         run: dotnet nuget add source https://nuget.pkg.github.com/${{github.repository_owner}}/index.json --name github --username ${{github.actor}} --password ${{github.token}} --store-password-in-clear-text
+
+      # Nightly
+      - name: Use latest pre-release of Zero Install .NET
+        if: github.event_name == 'schedule'
+        env:
+          GH_TOKEN: ${{github.token}}
+        run: src\set-0install-dotnet-branch.ps1 $env:NIGHTLY_DOTNET_BRANCH
 
       # Build
       - name: Build
