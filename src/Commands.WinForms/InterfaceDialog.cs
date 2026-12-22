@@ -113,7 +113,7 @@ public sealed partial class InterfaceDialog : OKCancelDialog
         {
             _candidates = [];
         }
-        catch (Exception ex) when (ex is IOException or WebException or UnauthorizedAccessException or SignatureException or SolverException)
+        catch (Exception ex) when (ex is IOException or WebException or UnauthorizedAccessException or InvalidDataException or SignatureException or SolverException)
         {
             Msg.Inform(this, ex.Message, MsgSeverity.Error);
             DialogResult = DialogResult.None;  // Prevent "OK" button from closing dialog
