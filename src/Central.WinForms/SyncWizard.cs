@@ -429,7 +429,9 @@ public sealed partial class SyncWizard : Form
             return;
         }
 
-        CommandUtils.Start(SyncApps.Name);
+        CommandUtils.Start(_machineWide
+            ? [SyncApps.Name, "--machine"]
+            : [SyncApps.Name]);
     }
     #endregion
 
