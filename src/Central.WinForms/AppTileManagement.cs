@@ -28,20 +28,31 @@ public class AppTileManagement
     /// <param name="handler">A callback object used when the the user needs to be asked questions or informed about download and IO tasks.</param>
     public AppTileManagement(AppTileList tileListMyApps, AppTileList tileListCatalog, bool machineWide, ITaskHandler handler)
     {
-        var services = new ServiceProvider(handler);
-
+        _handler = handler;
         _tileListMyApps = tileListMyApps;
         _tileListCatalog = tileListCatalog;
         _tileListMyApps.MachineWide = _tileListCatalog.MachineWide = _machineWide = machineWide;
 
+        _iconUpdateQueue = new(handler.CancellationToken);
+
+        LoadServices();
+    }
+
+    private readonly ITaskHandler _handler;
+
+    /// <summary>
+    /// Creates new service instances, to pick up any changes made to the configuration by other processes.
+    /// </summary>
+    private void LoadServices()
+    {
+        var services = new ServiceProvider(_handler);
         _feedManager = services.FeedManager;
         _catalogManager = services.CatalogManager;
         _iconStore = IconStores.Cache(services.Config, services.Handler);
-        _iconUpdateQueue = new(handler.CancellationToken);
     }
 
     private readonly AppTileList _tileListMyApps;
-    private readonly IFeedManager _feedManager;
+    private IFeedManager _feedManager;
     private AppList _appList = new();
 
     /// <summary>
@@ -125,7 +136,7 @@ public class AppTileManagement
     }
 
     private readonly AppTileList _tileListCatalog;
-    private readonly ICatalogManager _catalogManager;
+    private ICatalogManager _catalogManager;
     private Catalog _catalog = new();
 
     /// <summary>
@@ -147,7 +158,11 @@ public class AppTileManagement
     /// <exception cref="SignatureException">The signature data of a remote catalog file could not be verified.</exception>
     /// <exception cref="UriFormatException">An invalid catalog source is specified in the configuration file.</exception>
     public async Task UpdateCatalogAsync()
-        => SetCatalog(await Task.Run(() => _catalogManager.GetOnline()));
+    {
+        LoadServices();
+        var catalogManager = _catalogManager;
+        SetCatalog(await Task.Run(catalogManager.GetOnline));
+    }
 
     private void SetCatalog(Catalog newCatalog)
     {
@@ -190,7 +205,7 @@ public class AppTileManagement
         }
     }
 
-    private readonly IIconStore _iconStore;
+    private IIconStore _iconStore;
     private readonly JobQueue _iconUpdateQueue;
     private readonly SemaphoreSlim _iconDownloadSemaphore = new(initialCount: 5);
 
