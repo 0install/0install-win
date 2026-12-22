@@ -24,7 +24,9 @@ public class CommandUtils
            GetStartInfo(args).Start();
         }
         #region Error handling
-        catch (IOException ex)
+        catch (OperationCanceledException)
+        {}
+        catch (Exception ex) when (ex is IOException or NotAdminException)
         {
             Msg.Inform(null, ex.Message, MsgSeverity.Error);
         }
@@ -43,6 +45,10 @@ public class CommandUtils
             return await Task.Run(() => (ExitCode)GetStartInfo(args).Run());
         }
         #region Error handling
+        catch (OperationCanceledException)
+        {
+            return ExitCode.UserCanceled;
+        }
         catch (Exception ex) when (ex is IOException or NotAdminException)
         {
             Msg.Inform(null, ex.Message, MsgSeverity.Error);

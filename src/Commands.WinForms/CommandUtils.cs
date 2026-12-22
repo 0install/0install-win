@@ -21,7 +21,9 @@ public static class CommandUtils
             GetStartInfo(args).Start();
         }
         #region Error handling
-        catch (IOException ex)
+        catch (OperationCanceledException)
+        {}
+        catch (Exception ex) when (ex is IOException or NotAdminException)
         {
             Msg.Inform(null, ex.Message, MsgSeverity.Error);
         }
@@ -40,7 +42,7 @@ public static class CommandUtils
         }
         #region Error handling
         catch (OperationCanceledException) {}
-        catch (Exception ex) when (ex is PlatformNotSupportedException or IOException)
+        catch (Exception ex) when (ex is PlatformNotSupportedException or IOException or NotAdminException)
         {
             Msg.Inform(null, ex.Message, MsgSeverity.Error);
         }
