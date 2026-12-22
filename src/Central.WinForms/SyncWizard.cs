@@ -477,12 +477,7 @@ public sealed partial class SyncWizard : Form
             Sync(SyncResetMode.Server);
         }
         #region Error handling
-        catch (WebException ex)
-        {
-            Error(ex);
-            return;
-        }
-        catch (InvalidDataException ex)
+        catch (Exception ex) when (ex is WebException or IOException or UnauthorizedAccessException or InvalidDataException or ConflictException)
         {
             Error(ex);
             return;
