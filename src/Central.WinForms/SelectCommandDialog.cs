@@ -81,14 +81,22 @@ public sealed partial class SelectCommandDialog : OKCancelDialog
 
         Text = Resources.Run + @" " + feed.Name;
 
+        // Remember what the user entered so far, since refilling the lists discards it
+        string selectedVersion = comboBoxVersion.Text;
+        string selectedCommand = GetCommand();
+
         comboBoxVersion.Items.Clear();
         if (selections.MainImplementation.Candidates?.GetSuitableVersions() is {} versions)
             comboBoxVersion.Items.AddRange(versions.ToArray<object>());
+        comboBoxVersion.Text = selectedVersion;
 
         comboBoxCommand.Items.Clear();
         if (feed.EntryPoints is []) comboBoxCommand.Items.Add(new EntryPointWrapper(feed, Command.NameRun));
         else comboBoxCommand.Items.AddRange(feed.EntryPoints.Select(entryPoint => new EntryPointWrapper(feed, entryPoint)).ToArray<object>());
-        comboBoxCommand.SelectedIndex = 0;
+
+        int commandIndex = comboBoxCommand.Items.Cast<EntryPointWrapper>().Select(x => x.GetCommand()).ToList().IndexOf(selectedCommand);
+        if (commandIndex == -1 && !string.IsNullOrEmpty(selectedCommand)) comboBoxCommand.Text = selectedCommand;
+        else comboBoxCommand.SelectedIndex = Math.Max(0, commandIndex);
     }
 
     private void UpdateLabels(object sender, EventArgs e)
@@ -121,6 +129,12 @@ public sealed partial class SelectCommandDialog : OKCancelDialog
     }
 
     /// <summary>
+    /// Returns the selected command, falling back to the text the user typed.
+    /// </summary>
+    private string GetCommand()
+        => (comboBoxCommand.SelectedItem as EntryPointWrapper)?.GetCommand() ?? comboBoxCommand.Text;
+
+    /// <summary>
     /// Returns the arguments to pass to <c>0install run</c>.
     /// </summary>
     private IEnumerable<string> GetArgs()
@@ -132,7 +146,7 @@ public sealed partial class SelectCommandDialog : OKCancelDialog
             yield return version;
         }
 
-        string command = (comboBoxCommand.SelectedItem as EntryPointWrapper)?.GetCommand() ?? comboBoxCommand.Text;
+        string command = GetCommand();
         if (!string.IsNullOrEmpty(command) && command != Command.NameRun)
         {
             yield return "--command";
