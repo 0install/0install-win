@@ -74,10 +74,6 @@
     <value>&amp;Entfernen</value>
     <comment>Manually overriden.</comment>
   </data>
-  <data name="buttonRunAsAdmin.Text" xml:space="preserve">
-    <value>Als Admin ausführen</value>
-    <comment>Manually overriden.</comment>
-  </data>
   <data name="buttonVerify.Text" xml:space="preserve">
     <value>&amp;Verifizieren</value>
     <comment>Manually overriden.</comment>

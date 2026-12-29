@@ -42,7 +42,7 @@ public class CommandUtils
     {
         try
         {
-            return await Task.Run(() => (ExitCode)GetStartInfo(args).Run());
+            return (ExitCode)await GetStartInfo(args).RunAsync();
         }
         #region Error handling
         catch (OperationCanceledException)
